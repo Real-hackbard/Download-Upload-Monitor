@@ -155,8 +155,12 @@ As the information brought by web server monitoring services is in most cases ur
 # :wrench: TChart component
 TChart is the core charting component of TeeChart (by Steema Software) for Delphi and RAD Studio, designed for both VCL and FireMonkey applications. A standard version is included in most editions of RAD Studio (excluding the Starter edition), while TeeChart Pro offers a significantly broader range of chart types, functions, tools, and platform support (including iOS, Android, and Linux). You can find further details in the [Embarcadero DocWiki](https://docwiki.embarcadero.com/RADStudio/Sydney/de/TeeChart) regarding TeeChart and on the [Steema Software](https://www.steema.com/product/vcl) product page.
 
+In RAD Studio, TeeChart is already integrated (except in the Starter edition) and can be installed via the Feature Installer or the Platform Manager. You can find more information in the Embarcadero DocWiki regarding TeeChart.
 
-
-
+* Install the included version of TeeChart
+  * In RAD Studio, open the Feature Installer—also known as the manager for platforms and additional features (accessible via the setup/feature manager or "Manage Platforms").
+  * Select the desired TeeChart component (e.g., TeeChart Standard / Additional Features).
+  * Confirm and apply the changes so that the packages are downloaded and set up.
+  * Then, search the tool palette for TChart or the TeeChart Wizard.
 
 
