@@ -24,7 +24,7 @@ Organizations often use a dedicated interface for all management traffic and thu
 
 </br></br>
 
-In {telecommunications](https://en.wikipedia.org/wiki/Telecommunications), data rate units are commonly multiples of [bits per second](https://en.wikipedia.org/wiki/Bit_rate) (bit/s) and bytes per second (B/s). For example, the [data rates](https://en.wikipedia.org/wiki/Data_rate) of modern residential high-speed Internet connections are commonly expressed in megabits per second (Mbit/s). They are used as units of measurement for expressing data transfer rate, the average number of bits (bit rate), characters or symbols ([symbol rate](https://en.wikipedia.org/wiki/Symbol_rate)), or data blocks per unit time passing through a communication link in a data-transmission system.
+In [telecommunications](https://en.wikipedia.org/wiki/Telecommunications), data rate units are commonly multiples of [bits per second](https://en.wikipedia.org/wiki/Bit_rate) (bit/s) and bytes per second (B/s). For example, the [data rates](https://en.wikipedia.org/wiki/Data_rate) of modern residential high-speed Internet connections are commonly expressed in megabits per second (Mbit/s). They are used as units of measurement for expressing data transfer rate, the average number of bits (bit rate), characters or symbols ([symbol rate](https://en.wikipedia.org/wiki/Symbol_rate)), or data blocks per unit time passing through a communication link in a data-transmission system.
 
 </br>
 
