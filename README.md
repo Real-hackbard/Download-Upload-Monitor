@@ -166,10 +166,10 @@ In RAD Studio, TeeChart is already integrated (except in the Starter edition) an
 <br>
 
 * ### Install the included version of TeeChart
-  * In RAD Studio, open the Feature Installer—also known as the manager for platforms and additional features (accessible via the setup/feature manager or "Manage Platforms").
-  * Select the desired TeeChart component (e.g., TeeChart Standard / Additional Features).
-  * Confirm and apply the changes so that the packages are downloaded and set up.
-  * Then, search the tool palette for TChart or the TeeChart Wizard.
+  * In Delphi, open the menu via Tools > Manage Platforms.
+  * Switch to the Options page and enable TeeChart Standard or the desired components.
+  * Confirm the dialog so that the packages are added or installed.
+  * If the option is missing or needs to be adjusted, restart the RAD Studio / Delphi 11 installer and select TeeChart from the additional components/platforms.
 
 * ### Install an external or Pro version of Steema
   * Close RAD Studio before installing a separate version of TeeChart (e.g., Pro or Source Code).
