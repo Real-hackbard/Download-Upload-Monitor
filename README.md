@@ -157,7 +157,7 @@ TChart is the core charting component of TeeChart (by Steema Software) for Delph
 
 In RAD Studio, TeeChart is already integrated (except in the Starter edition) and can be installed via the Feature Installer or the Platform Manager. You can find more information in the Embarcadero DocWiki regarding TeeChart.
 
-* Install the included version of TeeChart
+* ### :wrench: Install the included version of TeeChart
   * In RAD Studio, open the Feature Installer—also known as the manager for platforms and additional features (accessible via the setup/feature manager or "Manage Platforms").
   * Select the desired TeeChart component (e.g., TeeChart Standard / Additional Features).
   * Confirm and apply the changes so that the packages are downloaded and set up.
