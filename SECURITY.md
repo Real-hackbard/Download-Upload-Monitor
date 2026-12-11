@@ -8,6 +8,7 @@ currently being supported with security updates.
 | Version | Supported          |
 | ------- | ------------------ |
 | 1.0.x   | :white_check_mark: |
+| 1.0.1   | :white_check_mark: Implement LanSpeed.pas file, BugFix : precise speed determination of the network adapter |
 
 ## Reporting a Vulnerability
 
