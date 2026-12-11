@@ -134,7 +134,9 @@ Uploading refers to transmitting data from one computer system to another throug
 
 Uploading directly contrasts with downloading, where data is received over a network. In the case of users uploading files over the internet, uploading is often slower than downloading as many [internet service providers](https://en.wikipedia.org/wiki/Internet_service_provider) (ISPs) offer [asymmetric connections](https://en.wikipedia.org/wiki/ADSL), which offer more network [bandwidth](https://en.wikipedia.org/wiki/Bandwidth_(computing)) for downloading than uploading.
 
-### :speech_balloon: Notification:
+<br>
+
+# :speech_balloon: Notification:
 As the information brought by web server monitoring services is in most cases urgent and may be of crucial importance, various notification methods may be used: e-mail, landline and cell phones, messengers, SMS, fax, pagers, etc.
 
 
