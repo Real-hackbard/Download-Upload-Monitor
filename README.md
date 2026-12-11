@@ -136,7 +136,7 @@ Uploading directly contrasts with downloading, where data is received over a net
 
 <br>
 
-# TChart component
+# :wrench: TChart component
 TChart is the core charting component of TeeChart (by Steema Software) for Delphi and RAD Studio, designed for both VCL and FireMonkey applications. A standard version is included in most editions of RAD Studio (excluding the Starter edition), while TeeChart Pro offers a significantly broader range of chart types, functions, tools, and platform support (including iOS, Android, and Linux). You can find further details in the [Embarcadero DocWiki](https://docwiki.embarcadero.com/RADStudio/Sydney/de/TeeChart) regarding TeeChart and on the [Steema Software](https://www.steema.com/product/vcl) product page.
 
 
