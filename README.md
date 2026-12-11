@@ -22,7 +22,7 @@ Organizations often use a dedicated interface for all management traffic and thu
 
 </br>
 
-![DownUpMon](https://github.com/user-attachments/assets/a5e175b4-6bf8-440f-ab91-7547baa28294)
+<img width="700" height="495" alt="Download Upload Monitor" src="https://github.com/user-attachments/assets/bd289316-3a72-4f81-8309-d4cce811f350" />
 
 </br>
 
