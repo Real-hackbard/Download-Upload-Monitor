@@ -95,8 +95,8 @@ These units are often used in a manner inconsistent with the IEC standard.
     * 125,000,000,000,000 bytes per second
     * 125 terabytes per second
 
-> ### Decimal multiples of bytes:
-> These units are often not used in the suggested ways; see § Variations.
+# Decimal multiples of bytes:
+These units are often not used in the suggested ways; see § Variations.
 
 ### :speech_balloon: Kilobyte per second:
 * kilobyte per second (kB/s) (sometimes abbreviated "kBps") is a unit of data transfer rate equal to:
