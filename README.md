@@ -53,7 +53,7 @@ In [telecommunications](https://en.wikipedia.org/wiki/Telecommunications), data 
 
 </br>
 
-# Decimal multiples of bits
+# :speech_balloon: Decimal multiples of bits
 These units are often used in a manner inconsistent with the IEC standard.
 
 ### :speech_balloon: Kilobit per second:
@@ -95,7 +95,7 @@ These units are often used in a manner inconsistent with the IEC standard.
     * 125,000,000,000,000 bytes per second
     * 125 terabytes per second
 
-# Decimal multiples of bytes:
+# :speech_balloon: Decimal multiples of bytes:
 These units are often not used in the suggested ways; see § Variations.
 
 ### :speech_balloon: Kilobyte per second:
