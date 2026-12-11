@@ -51,8 +51,8 @@ In [telecommunications](https://en.wikipedia.org/wiki/Telecommunications), data 
 | [gibibit per second](https://en.wikipedia.org/wiki/Data-rate_units#Gigabit_per_second) | Gibit/s       | [2<sup>30</sup>](https://en.wikipedia.org/wiki/Power_of_two#Powers_of_1024)       | [1024<sup>3</sup>](https://en.wikipedia.org/wiki/Power_of_two#Powers_of_1024) |
 | [tebibit per second](https://en.wikipedia.org/wiki/Data-rate_units#Terabit_per_second) | Tibit/s       | [2<sup>40</sup>](https://en.wikipedia.org/wiki/Power_of_two#Powers_of_1024)       | [1024<sup>4</sup>](https://en.wikipedia.org/wiki/Power_of_two#Powers_of_1024) |
 
-> ### Decimal multiples of bits
-> These units are often used in a manner inconsistent with the IEC standard.
+# Decimal multiples of bits
+These units are often used in a manner inconsistent with the IEC standard.
 
 ### :speech_balloon: Kilobit per second:
 * Kilobit per second (symbol kbit/s or kb/s, often abbreviated "kbps") is a unit of data transfer rate equal to:
@@ -127,7 +127,7 @@ In [telecommunications](https://en.wikipedia.org/wiki/Telecommunications), data 
     * 8 terabits per second
 
 
-### :speech_balloon: Upload:
+# :speech_balloon: Upload:
 Uploading refers to transmitting data from one computer system to another through means of a network. Common methods of uploading include: uploading via [web browsers](https://en.wikipedia.org/wiki/Web_browser), FTP [clients](https://en.wikipedia.org/wiki/Client%E2%80%93server_model), and terminals (SCP/SFTP). Uploading can be used in the context of (potentially many) clients that send files to a central server. While uploading can also be defined in the context of sending files between distributed clients, such as with a [peer-to-peer](https://en.wikipedia.org/wiki/Peer-to-peer) (P2P) file-sharing [protocol](https://en.wikipedia.org/wiki/Communication_protocol) like BitTorrent, the term [file sharing](https://en.wikipedia.org/wiki/File_sharing) is more often used in this case. Moving files within a computer system, as opposed to over a network, is called file copying.
 
 Uploading directly contrasts with downloading, where data is received over a network. In the case of users uploading files over the internet, uploading is often slower than downloading as many [internet service providers](https://en.wikipedia.org/wiki/Internet_service_provider) (ISPs) offer [asymmetric connections](https://en.wikipedia.org/wiki/ADSL), which offer more network [bandwidth](https://en.wikipedia.org/wiki/Bandwidth_(computing)) for downloading than uploading.
