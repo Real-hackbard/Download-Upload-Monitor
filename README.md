@@ -134,6 +134,12 @@ Uploading refers to transmitting data from one computer system to another throug
 
 Uploading directly contrasts with downloading, where data is received over a network. In the case of users uploading files over the internet, uploading is often slower than downloading as many [internet service providers](https://en.wikipedia.org/wiki/Internet_service_provider) (ISPs) offer [asymmetric connections](https://en.wikipedia.org/wiki/ADSL), which offer more network [bandwidth](https://en.wikipedia.org/wiki/Bandwidth_(computing)) for downloading than uploading.
 
+<br>
+
+# TChart component
+TChart is the core charting component of TeeChart (by Steema Software) for Delphi and RAD Studio, designed for both VCL and FireMonkey applications. A standard version is included in most editions of RAD Studio (excluding the Starter edition), while TeeChart Pro offers a significantly broader range of chart types, functions, tools, and platform support (including iOS, Android, and Linux). You can find further details in the [Embarcadero DocWiki](https://docwiki.embarcadero.com/RADStudio/Sydney/de/TeeChart) regarding TeeChart and on the [Steema Software](https://www.steema.com/product/vcl) product page.
+
+
 ### :speech_balloon: Notification:
 As the information brought by web server monitoring services is in most cases urgent and may be of crucial importance, various notification methods may be used: e-mail, landline and cell phones, messengers, SMS, fax, pagers, etc.
 
